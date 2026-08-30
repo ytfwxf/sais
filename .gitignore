@@ -1,2 +1,6 @@
 metadata/
 targets/
+*.mp4
+*.json
+referee
+sais.sh
